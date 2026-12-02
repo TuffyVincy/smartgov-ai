@@ -1,0 +1,54 @@
+:root {
+  /* Ambient Sky-Blue & Frosted Glass Surfaces */
+  --color-bg-page: #e8f3ff;
+  --color-bg-gradient: linear-gradient(135deg, #cde5ff 0%, #eef6ff 48%, #d4e9ff 100%);
+  --color-bg-surface: rgba(255, 255, 255, 0.76);
+  --color-bg-surface-strong: rgba(255, 255, 255, 0.88);
+  --color-bg-tint: rgba(219, 236, 255, 0.65);
+  --color-bg-muted: rgba(226, 236, 248, 0.72);
+
+  /* Brand & Primary */
+  --color-primary: #0f3d75;
+  --color-primary-hover: #0a2a52;
+  --color-secondary: #1d63b8;
+  --color-secondary-soft: rgba(219, 234, 254, 0.85);
+
+  /* Civic Accents (used subtly) */
+  --color-saffron: #e67e22;
+  --color-saffron-soft: rgba(255, 244, 232, 0.9);
+  --color-green: #15803d;
+  --color-green-soft: rgba(236, 253, 243, 0.9);
+
+  /* Semantic Status */
+  --color-warning: #b45309;
+  --color-warning-soft: rgba(254, 243, 199, 0.9);
+  --color-danger: #b91c1c;
+  --color-danger-soft: rgba(254, 226, 226, 0.9);
+
+  /* Typography & Glass Borders */
+  --color-text: #0f172a;
+  --color-text-muted: #475569;
+  --color-border: rgba(255, 255, 255, 0.82);
+  --color-border-subtle: rgba(186, 210, 238, 0.65);
+
+  /* Font */
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    Roboto, sans-serif;
+
+  /* Radii & Glass Shadows */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-pill: 9999px;
+
+  --glass-blur: blur(18px);
+  --shadow-card: 0 10px 30px rgba(15, 61, 117, 0.07),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  --shadow-hover: 0 16px 38px rgba(15, 61, 117, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+
+  /* Layout Dimensions */
+  --container-max: 1240px;
+  --header-height: 72px;
+  --sidebar-width: 264px;
+}
